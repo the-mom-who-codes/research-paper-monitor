@@ -1,4 +1,4 @@
-# 📚 arXiv Research Paper Monitor (Agent)
+# arXiv Research Paper Monitor (Agent)
 
 An autonomous agent that watches arXiv for new papers on your research topics,
 summarizes each one with an LLM, and emails you a digest. It remembers what it
