@@ -1,0 +1,3 @@
+arxiv>=2.1
+anthropic>=0.39
+python-dotenv>=1.0

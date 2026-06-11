@@ -1,0 +1,17 @@
+# Secrets — never commit
+.env
+
+# The agent's memory and output (local only)
+seen_papers.json
+latest_digest.html
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
